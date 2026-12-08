@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A broadcast glyph (node + two signal arcs) in LiaisonOS orange, within
+     the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M54,72 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path
+        android:strokeColor="#FFA500"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M38,56 a22,22 0 0,1 32,0" />
+    <path
+        android:strokeColor="#FFA500"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M27,45 a38,38 0 0,1 54,0" />
+</vector>
